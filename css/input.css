@@ -34,6 +34,10 @@
 }
 
 @layer components {
+  #site-nav {
+    @apply sticky top-0 z-40;
+  }
+
   .nav-link {
     @apply rounded-sm px-2 py-1 text-sm tracking-wide text-white/80 transition hover:text-white;
   }

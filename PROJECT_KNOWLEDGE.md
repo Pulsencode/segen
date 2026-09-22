@@ -192,7 +192,7 @@ The nav bar, footer, and the floating WhatsApp button are shared across every pa
 
 **Nav:** Home / About / Services / Contact, primary CTA `Contact Us`.
 
-**Footer:** Logo, `HEALTHCARE RECRUITMENT`, short description, phone `+91 6235 123 456`, email `info@segenhealthcare.com`, quick links, Privacy Policy + Legal Notice links, copyright, social icons (placeholder URLs until the client supplies real ones). No office address until verified.
+**Footer:** Logo, `HEALTHCARE RECRUITMENT`, short description, phone `+49 176 20174130`, email `info@segenhealthcare.com`, quick links, Privacy Policy + Legal Notice links, copyright, social icons (placeholder URLs until the client supplies real ones). No office address until verified.
 
 Do not invent contact details, addresses, social URLs, or legal/registration details.
 
@@ -201,7 +201,7 @@ Do not invent contact details, addresses, social URLs, or legal/registration det
 A persistent floating WhatsApp button appears on every page, bottom-right corner, and is the site's primary direct-contact mechanism (there is no contact form — see Section 3).
 
 - Implemented as part of the same shared footer partial (or its own small partial/script) so it appears everywhere automatically, consistent with 8.1.
-- Fixed position, bottom-right, standard WhatsApp icon, using the approved phone number `+91 6235 123 456` via a `https://wa.me/916235123456` link.
+- Fixed position, bottom-right, standard WhatsApp icon, using the approved phone number `+49 176 20174130` via a `https://wa.me/4917620174130` link.
 - Pending client confirmation that WhatsApp is actively monitored on that number before launch.
 - Should remain visible but not obstruct page content on mobile (e.g. respect safe-area insets, don't overlap footer CTAs).
 
